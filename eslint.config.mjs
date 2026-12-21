@@ -5,5 +5,12 @@ import ts from 'eslint-config-next/typescript'
 export default defineConfig([
   ...next,
   ...ts,
-  globalIgnores(['.next/**', 'test-results/**', 'playwright-report/**', 'public/sw.js', 'next-env.d.ts']),
+  globalIgnores([
+    'build/**',
+    '.next/**',
+    'test-results/**',
+    'playwright-report/**',
+    'public/sw.js',
+    'next-env.d.ts',
+  ]),
 ])
