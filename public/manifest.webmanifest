@@ -1,0 +1,16 @@
+{
+  "name": "Hadaq • حداق",
+  "short_name": "Hadaq",
+  "description": "Fishing forecasts, species and a private log for Kuwait.",
+  "id": "/",
+  "scope": "/",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f7f8",
+  "theme_color": "#08354a",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
